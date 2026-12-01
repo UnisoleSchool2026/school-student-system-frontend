@@ -20,7 +20,7 @@
     "katex": "^0.19.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tldraw": "^5.1.1"
+    "tldraw": "^5.6.2"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"
